@@ -33,15 +33,15 @@ services:
     healthcheck:
       disable: false
 
-
-  immichframe:
-    container_name: immichframe
-    image: ghcr.io/immichframe/immichframe:v1.0.33.0
-    restart: always
-    ports:
-      - "4200:8080"
-    env_file:
-      - .env
+  # RUN ONLY AFTER SETUP API
+  # immichframe:
+  #   container_name: immichframe
+  #   image: ghcr.io/immichframe/immichframe:v1.0.33.0
+  #   restart: always
+  #   ports:
+  #     - "4200:8080"
+  #   env_file:
+  #     - .env
 
   redis:
     container_name: immich_redis
